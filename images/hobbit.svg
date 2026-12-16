@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 240 360">
+<rect width="240" height="360" fill="#194c46"/>
+<circle cx="126" cy="178" r="51" fill="#edb956"/><path fill="#84ad94" d="M0 224l58-83 35 42 57-75 90 112v140H0"/><path fill="#fff1ce" d="M122 145l28-37 33 41-28-14-9 12-6-12z"/><path fill="#356659" d="M0 182l92 54 148-72v196H0"/><path fill="#91aa60" d="M0 261Q121 151 240 266V360H0"/><path fill="#edca8e" d="M115 292L60 360H193L137 292"/><circle cx="126" cy="263" r="44" stroke="#f4d090" stroke-width="6" fill="#164a40"/><circle cx="126" cy="263" r="5" fill="#ffc85b"/>
+<g text-anchor="middle" fill="#fff0cb"><text x="126" y="34" font-family="Arial" font-size="16">Дж. Р. Р. Толкин</text><text x="126" y="90" font-family="Georgia" font-weight="bold" font-size="43">Хоббит<tspan x="126" dy="32"></tspan></text></g>
+<rect width="11" height="360" opacity=".19"/><rect x="12" width="2" height="360" fill="white" opacity=".23"/>
+</svg>

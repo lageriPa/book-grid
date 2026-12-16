@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 240 360">
+<rect width="240" height="360" fill="#97422f"/>
+<circle cx="157" cy="220" r="65" fill="#fbc479"/><path fill="#215663" d="M0 280l61-53 16 4 35-41 34 56 24-9 70 46v77H0"/><path fill="#438996" d="M0 274h240v86H0"/><path stroke="#ffe0a6" stroke-width="3" d="M78 287h86m-31 13h59m-150 8h64m6 22h52"/><path fill="#ffeac1" d="M69 202C60 185 44 179 44 159a27 27 0 0 1 54 0c0 20-16 26-25 43zM66 206h10v9H66z"/><path fill="#d77348" d="M71 132q-25 20 0 70 25-50 0-70"/>
+<g text-anchor="middle" fill="#fff0cb"><text x="126" y="34" font-family="Arial" font-size="16">Жюль Верн</text><text x="126" y="76" font-family="Georgia" font-weight="bold" font-size="25">Таинственный<tspan x="126" dy="32">остров</tspan></text></g>
+<rect width="11" height="360" opacity=".19"/><rect x="12" width="2" height="360" fill="white" opacity=".23"/>
+</svg>
